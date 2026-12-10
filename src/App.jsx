@@ -78,6 +78,27 @@ const skills = [
   'Git',
 ];
 
+const certifications = [
+  {
+    name: 'Web Development Fundamentals',
+    issued: 'August 06, 2026',
+    certificate: '/cert-web-development.pdf',
+    verification: 'https://www.credly.com/badges/a3dd25e1-0395-4c06-bee1-c6cac370c2db',
+  },
+  {
+    name: 'Cloud Computing Fundamentals',
+    issued: 'August 05, 2026',
+    certificate: '/cert-cloud-computing.pdf',
+    verification: 'https://www.credly.com/badges/099befce-a9f4-4539-b99e-1c47c89e1a07',
+  },
+  {
+    name: 'Getting Started with Generative AI',
+    issued: 'August 03, 2026',
+    certificate: '/cert-generative-ai.pdf',
+    verification: 'https://www.credly.com/go/UfSv4pfC',
+  },
+];
+
 function ArrowIcon({ diagonal = false }) {
   return (
     <svg
@@ -189,6 +210,7 @@ function App() {
           <a href="#about" onClick={closeMenu}>About</a>
           <a href="#experience" onClick={closeMenu}>Experience</a>
           <a href="#skills" onClick={closeMenu}>Skills</a>
+          <a href="#certifications" onClick={closeMenu}>Certifications</a>
           <a href="https://github.com/JinuShaji/" target="_blank" rel="noreferrer">GitHub</a>
           <a href="/Jinu_Shaji_FullStack_MERN.pdf" download="Jinu_Shaji_FullStack_MERN.pdf" onClick={closeMenu}>Resume</a>
           <a className="nav-contact" href="mailto:jinushaji1208@gmail.com">
@@ -389,9 +411,44 @@ function App() {
               <ul className="skills-list">
                 {skills.map((skill) => <li key={skill}>{skill}</li>)}
               </ul>
-              <p className="skills-certifications">
-                Certifications: Web Development Fundamentals, Cloud Computing Fundamentals, and Getting Started with Generative AI — IBM SkillsBuild.
-              </p>
+            </div>
+          </div>
+        </section>
+
+        <section className="certifications-section section-pad" id="certifications">
+          <div className="page-width">
+            <div className="certifications-heading">
+              <div>
+                <p className="eyebrow">CONTINUOUS LEARNING</p>
+                <h2>IBM SkillsBuild<br /><span>certifications.</span></h2>
+              </div>
+              <p>Recognizing ongoing learning across web development, cloud computing, and generative AI.</p>
+            </div>
+            <div className="certifications-grid">
+              {certifications.map((certification, index) => (
+                <motion.article
+                  className="certification-card"
+                  key={certification.name}
+                  initial={{ opacity: 0, y: 18 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.25 }}
+                  transition={{ duration: 0.45, delay: index * 0.08 }}
+                >
+                  <div className="certification-mark" aria-hidden="true">IBM</div>
+                  <p className="certification-provider">IBM SKILLSBUILD</p>
+                  <h3>{certification.name}</h3>
+                  <p className="certification-issued">Issued {certification.issued}</p>
+                  <div className="certification-links">
+                    <a href={certification.certificate} target="_blank" rel="noreferrer">
+                      View certificate <ArrowIcon diagonal />
+                    </a>
+                    <a href={certification.verification} target="_blank" rel="noreferrer">
+                      Verify <ArrowIcon diagonal />
+                    </a>
+                  </div>
+                  <span className="certification-seal" aria-hidden="true">✳</span>
+                </motion.article>
+              ))}
             </div>
           </div>
         </section>
