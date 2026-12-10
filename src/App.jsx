@@ -7,7 +7,7 @@ const projects = [
     name: 'Voxbay cloud telephony platform.',
     type: 'VOXBAY SOLUTIONS · CLOUD TELEPHONY',
     description:
-      'A scalable cloud call management platform serving 1,000+ users. Built full-stack features, real-time call monitoring, Redis caching, RabbitMQ workflows, and secure role-based access.',
+      'A scalable cloud call management platform serving 6,000+ users. Built 20+ modules and features, real-time call monitoring, Redis caching, RabbitMQ workflows, and secure role-based access.',
     tags: ['Cloud Telephony', 'Node.js', 'React.js', 'Real-Time'],
     links: [{ label: 'Visit Voxbay', href: 'https://voxbay.com/' }],
     visual: 'telephony',
@@ -337,7 +337,7 @@ function App() {
                 <span className="experience-date">June 2022 – May 2026</span>
                 <div>
                   <h3>Full-Stack Developer</h3>
-                  <p>Voxbay Solutions · 1,000+ users · 65% performance improvement</p>
+                  <p>Voxbay Solutions · 6,000+ users · 20+ modules · 65% performance improvement</p>
                 </div>
               </li>
             </ol>
