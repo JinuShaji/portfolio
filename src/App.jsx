@@ -227,13 +227,13 @@ function App() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: 'easeOut' }}
           >
-            <p className="eyebrow"><span className="status-dot" /> 4+ YEARS IN FULL-STACK DEVELOPMENT</p>
+            <p className="eyebrow"><span className="status-dot" /> 4.5 YEARS IN FULL-STACK DEVELOPMENT</p>
             <h1>
               Hello, I’m<br />
               <span className="hero-name">Jinu Shaji<span className="period">.</span></span>
             </h1>
             <p className="hero-intro">
-              Full Stack Developer building scalable Node.js and React.js applications, secure APIs, optimized databases, and real-time communication systems.
+              Full Stack / Node.js Developer building scalable web applications, secure APIs, optimized databases, and real-time communication systems.
             </p>
             <div className="hero-actions">
               <a className="button button--dark" href="#work">
@@ -325,7 +325,7 @@ function App() {
             <div className="about-copy">
               <h2>Curious by nature.<br /><span>Developer by choice.</span></h2>
               <p>
-                I’m Jinu, a Full Stack Developer with 4+ years of experience building scalable web applications using Node.js, Express.js, React.js, and Next.js. I develop RESTful APIs and integrate frontend and backend services across MySQL and MongoDB databases.
+                I’m Jinu, a Full Stack Developer with 4.5 years of experience building scalable web applications using Node.js, Express.js, React.js, and Next.js. I develop RESTful APIs and integrate frontend and backend services across MySQL and MongoDB databases.
               </p>
               <p>
                 I build real-time applications with WebSocket and Socket.IO, improve performance with Redis caching and RabbitMQ, and implement secure authentication with JWT and role-based access control. I work with Agile practices, Git, Docker, AWS, and CI/CD workflows.
@@ -349,25 +349,6 @@ function App() {
               <p className="experience-intro">From building my MERN foundations to delivering full-stack products at scale.</p>
             </div>
             <ol className="experience-list">
-              <li className="experience-item experience-item--internship">
-                <div>
-                  <div className="experience-card-header">
-                    <div>
-                      <p className="experience-status">Internship</p>
-                      <h3>MERN Stack Intern</h3>
-                      <p className="experience-company">Zion Technologies</p>
-                    </div>
-                    <span className="experience-date">October 2021 – May 2022</span>
-                  </div>
-                  <ul className="experience-contributions experience-internship">
-                    <li>Developed responsive web applications using MongoDB, Express.js, React.js, and Node.js.</li>
-                    <li>Assisted in developing and integrating RESTful APIs with frontend components.</li>
-                    <li>Worked with MongoDB databases, including basic data management and CRUD operations.</li>
-                    <li>Debugged application issues and supported feature development.</li>
-                    <li>Collaborated with the development team to understand full-stack development workflows.</li>
-                  </ul>
-                </div>
-              </li>
               <li className="experience-item experience-item--voxbay">
                 <div>
                   <div className="experience-card-header">
@@ -393,6 +374,25 @@ function App() {
                     <li>Implemented RabbitMQ for asynchronous background processing.</li>
                     <li>Developed frontend features using React.js and Next.js.</li>
                     <li>Implemented JWT, OAuth, and role-based authentication.</li>
+                  </ul>
+                </div>
+              </li>
+              <li className="experience-item experience-item--internship">
+                <div>
+                  <div className="experience-card-header">
+                    <div>
+                      <p className="experience-status">Internship</p>
+                      <h3>MERN Stack Intern</h3>
+                      <p className="experience-company">Zion Technologies</p>
+                    </div>
+                    <span className="experience-date">October 2021 – May 2022</span>
+                  </div>
+                  <ul className="experience-contributions experience-internship">
+                    <li>Developed responsive web applications using MongoDB, Express.js, React.js, and Node.js.</li>
+                    <li>Assisted in developing and integrating RESTful APIs with frontend components.</li>
+                    <li>Worked with MongoDB databases, including basic data management and CRUD operations.</li>
+                    <li>Debugged application issues and supported feature development.</li>
+                    <li>Collaborated with the development team to understand full-stack development workflows.</li>
                   </ul>
                 </div>
               </li>

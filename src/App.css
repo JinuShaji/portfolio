@@ -182,7 +182,9 @@ h1, h2, h3, p { margin-top: 0; }
 .experience-stats strong { color: var(--green); font-family: 'Manrope', sans-serif; font-size: 27px; line-height: 1; }
 .experience-stats span { margin-top: 8px; color: #73756c; font-size: 10px; line-height: 1.35; }
 .experience-contributions-title { margin: 0 0 11px; font-family: 'DM Mono', monospace; font-size: 9px; font-weight: 600; text-transform: uppercase; letter-spacing: .8px; }
-.experience-contributions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 24px; margin: 0 0 15px; padding: 0; color: #686a60; font-size: 11px; line-height: 1.6; list-style: none; }
+.experience-contributions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 24px; margin: 0 0 15px; padding: 0; color: #686a60; font-size: 12px; line-height: 1.7; list-style: none; }
+.experience-item--voxbay .experience-contributions { font-size: 13px; line-height: 1.75; }
+.experience-item--voxbay .experience-contributions-title { font-size: 10px; }
 .experience-contributions li { position: relative; padding-left: 17px; }
 .experience-contributions li::before { position: absolute; left: 0; top: .58em; width: 6px; height: 6px; border-radius: 50%; background: var(--orange); content: ''; }
 .experience-internship { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 18px; }
