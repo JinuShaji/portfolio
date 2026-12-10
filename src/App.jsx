@@ -211,6 +211,7 @@ function App() {
           <a href="#experience" onClick={closeMenu}>Experience</a>
           <a href="#skills" onClick={closeMenu}>Skills</a>
           <a href="#certifications" onClick={closeMenu}>Certifications</a>
+          <a href="https://www.linkedin.com/in/shaji-jinu/" target="_blank" rel="noreferrer">LinkedIn</a>
           <a href="https://github.com/JinuShaji/" target="_blank" rel="noreferrer">GitHub</a>
           <a href="/Jinu_Shaji_FullStack_MERN.pdf" download="Jinu_Shaji_FullStack_MERN.pdf" onClick={closeMenu}>Resume</a>
           <a className="nav-contact" href="mailto:jinushaji1208@gmail.com">
