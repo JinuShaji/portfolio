@@ -321,23 +321,57 @@ function App() {
 
         <section className="experience-section section-pad" id="experience">
           <div className="page-width experience-layout">
-            <div>
+            <div className="experience-heading">
               <p className="eyebrow">MY EXPERIENCE</p>
               <h2>Where I’ve<br /><span>grown.</span></h2>
+              <p className="experience-intro">From building my MERN foundations to delivering full-stack products at scale.</p>
             </div>
             <ol className="experience-list">
-              <li className="experience-item">
-                <span className="experience-date">Oct 2021 – May 2022</span>
+              <li className="experience-item experience-item--internship">
                 <div>
-                  <h3>MERN Stack Intern</h3>
-                  <p>Zion Technologies</p>
+                  <div className="experience-card-header">
+                    <div>
+                      <p className="experience-status">Internship</p>
+                      <h3>MERN Stack Intern</h3>
+                      <p className="experience-company">Zion Technologies</p>
+                    </div>
+                    <span className="experience-date">October 2021 – May 2022</span>
+                  </div>
+                  <ul className="experience-contributions experience-internship">
+                    <li>Developed responsive web applications using MongoDB, Express.js, React.js, and Node.js.</li>
+                    <li>Assisted in developing and integrating RESTful APIs with frontend components.</li>
+                    <li>Worked with MongoDB databases, including basic data management and CRUD operations.</li>
+                    <li>Debugged application issues and supported feature development.</li>
+                    <li>Collaborated with the development team to understand full-stack development workflows.</li>
+                  </ul>
                 </div>
               </li>
-              <li className="experience-item">
-                <span className="experience-date">June 2022 – May 2026</span>
+              <li className="experience-item experience-item--voxbay">
                 <div>
-                  <h3>Full-Stack Developer</h3>
-                  <p>Voxbay Solutions · 6,000+ users · 20+ modules · 65% performance improvement</p>
+                  <div className="experience-card-header">
+                    <div>
+                      <p className="experience-status">Previous Employment</p>
+                      <h3>Full-Stack Developer</h3>
+                      <p className="experience-company">Voxbay Solutions</p>
+                    </div>
+                    <span className="experience-date">June 2022 – May 2026</span>
+                  </div>
+                  <div className="experience-stats">
+                    <div><strong>6,000+</strong><span>Users</span></div>
+                    <div><strong>20+</strong><span>Modules</span></div>
+                    <div><strong>65%</strong><span>Performance improvement</span></div>
+                  </div>
+                  <h4 className="experience-contributions-title">Key Responsibilities &amp; Achievements</h4>
+                  <ul className="experience-contributions">
+                    <li>Backend development using Node.js, Express.js, and REST APIs.</li>
+                    <li>Improved application performance by approximately 65% using Redis caching and database optimization.</li>
+                    <li>Developed 20+ modules for communication and call management.</li>
+                    <li>Implemented real-time functionality using Socket.IO, WebSocket, and Asterisk AMI.</li>
+                    <li>Optimized MySQL and MongoDB database queries and indexes.</li>
+                    <li>Implemented RabbitMQ for asynchronous background processing.</li>
+                    <li>Developed frontend features using React.js and Next.js.</li>
+                    <li>Implemented JWT, OAuth, and role-based authentication.</li>
+                  </ul>
                 </div>
               </li>
             </ol>
